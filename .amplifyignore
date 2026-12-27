@@ -1,0 +1,5 @@
+.agents/
+docs/
+tests/
+.env*
+.secrets/
